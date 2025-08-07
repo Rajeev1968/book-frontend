@@ -1,0 +1,87 @@
+/* src/index.css */
+
+ 
+
+body {
+
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+
+  background-color: #f4f4f4;
+
+  margin: 0;
+
+  padding: 0;
+
+}
+
+ 
+
+h1, h2, h3 {
+
+  color: #333;
+
+}
+
+ 
+
+button {
+
+  background-color: #007bff;
+
+  border: none;
+
+  padding: 10px 16px;
+
+  color: white;
+
+  font-size: 14px;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+  margin-top: 10px;
+
+}
+
+ 
+
+button:hover {
+
+  background-color: #0056b3;
+
+}
+
+ 
+
+input {
+
+  padding: 8px;
+
+  margin-right: 10px;
+
+  margin-top: 10px;
+
+  border-radius: 5px;
+
+  border: 1px solid #ccc;
+
+}
+
+ 
+
+nav {
+
+  margin-bottom: 20px;
+
+  padding: 10px 0;
+
+}
+
+ 
+
+nav button {
+
+  margin-right: 10px;
+
+}
